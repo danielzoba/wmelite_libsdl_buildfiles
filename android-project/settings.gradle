@@ -1,1 +1,2 @@
-include ':app'
+include ':app', ':lvl_library'
+project(':lvl_library').projectDir = new File('libraries/licensing/lvl_library')
