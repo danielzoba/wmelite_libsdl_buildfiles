@@ -12,7 +12,7 @@ android {
     buildToolsVersion "26.0.1"
     defaultConfig {
         if (buildAsApplication) {
-            applicationId "org.libsdl.app"
+            applicationId "rapaki.kapsk.game.ski"
         }
         minSdkVersion 14
         targetSdkVersion 26
@@ -21,7 +21,7 @@ android {
         externalNativeBuild {
             ndkBuild {
                 arguments "APP_PLATFORM=android-14"
-                abiFilters 'armeabi-v7a', 'x86'
+                abiFilters 'armeabi-v7a', 'x86', 'x86_64', 'arm64-v8a'
             }
         }
         testInstrumentationRunner "android.support.test.runner.AndroidJUnitRunner"
