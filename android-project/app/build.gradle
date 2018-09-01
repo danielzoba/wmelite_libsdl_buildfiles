@@ -67,4 +67,5 @@ dependencies {
     })
     testCompile 'junit:junit:4.12'
     compile project(":lvl_library")
+    compile project(":apkx_library")
 }
