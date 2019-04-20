@@ -1,3 +1,1 @@
-include ':app', ':lvl_library', ':apkx_library'
-project(':lvl_library').projectDir = new File('libraries/licensing/lvl_library')
-project(':apkx_library').projectDir = new File('libraries/expansion/apkx_library')
+include ':app'
