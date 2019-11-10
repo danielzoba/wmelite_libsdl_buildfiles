@@ -34,7 +34,7 @@ android {
             applicationId "rapaki.kapsk.game.ski"
         }
         minSdkVersion 14
-        targetSdkVersion 26
+        targetSdkVersion 28
         
         // comment out if used for a local build
         
