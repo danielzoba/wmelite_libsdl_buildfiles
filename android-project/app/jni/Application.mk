@@ -7,3 +7,7 @@ APP_ABI := armeabi-v7a arm64-v8a x86 x86_64
 
 # Min runtime API level
 APP_PLATFORM=android-14
+
+# go for C++14 from now on
+APP_CPPFLAGS += -std=c++14
+
