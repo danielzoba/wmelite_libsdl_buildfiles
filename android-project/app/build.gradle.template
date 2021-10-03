@@ -29,6 +29,7 @@ android {
             storePassword keystoreProperties['storePassword']
         }
     }
+    ndkVersion '21.1.6352462'
     defaultConfig {
         if (buildAsApplication) {
             applicationId "cz.offstudio.amulets"
