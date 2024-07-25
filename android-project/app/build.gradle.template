@@ -19,7 +19,10 @@ def keystoreProperties = new Properties()
 keystoreProperties.load(new FileInputStream(keystorePropertiesFile))
 
 android {
-    compileSdkVersion 35
+
+    namespace "rapaki.kapsk.game.ski"
+
+    compileSdkVersion 34
     signingConfigs {
         release {
             keyAlias keystoreProperties['keyAlias']
@@ -33,7 +36,7 @@ android {
         if (buildAsApplication) {
             applicationId "rapaki.kapsk.game.ski"
         }
-        minSdkVersion 16
+        minSdkVersion 21
         targetSdkVersion 35
         
         // comment out if used for a local build
@@ -92,7 +95,7 @@ android {
 
 dependencies {
     api fileTree(include: ['*.jar'], dir: 'libs')
-    def billing_version = "4.1.0"
+    def billing_version = "7.0.0"
     implementation 'com.google.android.material:material:1.2.1'
     implementation 'androidx.appcompat:appcompat:1.2.0'
     implementation "com.android.billingclient:billing:$billing_version"
