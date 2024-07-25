@@ -19,7 +19,10 @@ def keystoreProperties = new Properties()
 keystoreProperties.load(new FileInputStream(keystorePropertiesFile))
 
 android {
-    compileSdkVersion 30
+
+    namespace "cz.offstudio.amulets"
+
+    compileSdkVersion 34
     signingConfigs {
         release {
             keyAlias keystoreProperties['keyAlias']
@@ -33,8 +36,8 @@ android {
         if (buildAsApplication) {
             applicationId "cz.offstudio.amulets"
         }
-        minSdkVersion 16
-        targetSdkVersion 30
+        minSdkVersion 21
+        targetSdkVersion 35
         
         // comment out if used for a local build
         
@@ -62,6 +65,9 @@ android {
             signingConfig signingConfigs.release
         }
     }
+    lint {
+        abortOnError false
+    }
     if (!project.hasProperty('EXCLUDE_NATIVE_LIBS')) {
         sourceSets.main {
             jniLibs.srcDir 'libs'
@@ -72,9 +78,6 @@ android {
             }
         }
        
-    }
-    lintOptions {
-        abortOnError false
     }
     
     if (buildAsLibrary) {
